@@ -1,0 +1,17 @@
+{
+  "study_id": "AS-014",
+  "files": {
+    "code/reproduce_as014_audit.py": "949283ee7146cb73eb064e2f68af8f8e936cd3155e7eb1aa159cdcafe335d1e6",
+    "data/dr4_as014_323_verified_pool.csv": "3f76f241030373a14de8d191c771052cf4d371e897c5755bdc15efe1a20dab72",
+    "data/dr4_as014_audit_summary.json": "efd31a9576a3c481339cf0f48aae88889632b7a0d8cf790f9b7d65d3b1d23c6b",
+    "data/dr4_bh_two_body_orbit_126_audit.csv": "bc2934c3d4a47b76ea932bcd9873ed93ff26db9f87a9bb792ae6e2bf9d54d6c1",
+    "data/dr4_fgk_61_clean_lower_mass_gap.csv": "cf833664d1fcc6a4639e548bdbc53bbeb5c544eeb74bb8246a7a630001e5fa7e",
+    "data/dr4_mdwarf_20_clean_ns_and_mass_gap.csv": "d13695d0f552178721a80844477758700566c48e61cf178a9f9bf3492f76bb3a",
+    "data/dr4_nss_masses_16_m1ref_taxonomy.csv": "0596f8ca4d37f0277884f76f34821a516b0364a0bffedf604a5d9aae36231692",
+    "data/dr4_sdb_20_clean_dark_compact.csv": "8ddc928d07934c3d5f28501b6f14d712b65167c77637c469df0e555032499ef3",
+    "figures/fig1_dr4_nss_masses_blindspot_and_alias_trap.png": "9e9af6aa84550b0ed23f8899306be1ba8f99b619b4466321241de97e94ed9575",
+    "figures/fig2_dr4_sdb_mdwarf_masses_and_eccentricity_dichotomy.png": "76bb4eefe2ba9c778eb7b7042f9bdc58ee6439b6a9b8d45d762793c90f35f898",
+    "LICENSE": "a7248c3ba0e54c849c1b8308a597476e05cedd48b0956d0d7fc9240379871732",
+    "README.md": "b133e4855b802d9766fbb79308ee7a028a31a33b644fa98cee0e30645169b4d1"
+  }
+}

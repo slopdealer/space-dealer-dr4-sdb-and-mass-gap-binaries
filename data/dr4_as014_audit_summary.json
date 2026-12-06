@@ -1,0 +1,115 @@
+{
+  "study_id": "AS-014",
+  "title": "The gaiadr4.nss_masses Hot Subdwarf Omission Blind Spot, the P ~ 91 d Scan-Law Alias Trap, and an Evolutionary Eccentricity Dichotomy Across Dark sdB, M-Dwarf, and Lower-Mass-Gap Binaries",
+  "author": "Sean Russell",
+  "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia",
+  "nss_masses_global": {
+    "total_rows": 4323300,
+    "m2_populated": 558610,
+    "m2_null": 3764690,
+    "pct_m2_null": 87.08,
+    "n_m1ref_classes": 16,
+    "has_sdb_class": false
+  },
+  "allsky_high_fm_locus_audit": [
+    {
+      "locus": "ALL_HIGH_FM_GE_0p30",
+      "n_total": 36464,
+      "omitted_nss_masses": 2081,
+      "pct_omitted": 5.71,
+      "m2_is_null": 26658,
+      "pct_m2_null": 73.11,
+      "in_bh_tbo": 58
+    },
+    {
+      "locus": "LOWER_MASS_GAP_0p45_to_2p0",
+      "n_total": 12112,
+      "omitted_nss_masses": 870,
+      "pct_omitted": 7.18,
+      "m2_is_null": 8687,
+      "pct_m2_null": 71.72,
+      "in_bh_tbo": 0
+    },
+    {
+      "locus": "HOT_SUBDWARF_sdB_sdO",
+      "n_total": 44,
+      "omitted_nss_masses": 40,
+      "pct_omitted": 90.91,
+      "m2_is_null": 40,
+      "pct_m2_null": 90.91,
+      "in_bh_tbo": 1
+    },
+    {
+      "locus": "WHITE_DWARF",
+      "n_total": 27,
+      "omitted_nss_masses": 0,
+      "pct_omitted": 0.0,
+      "m2_is_null": 27,
+      "pct_m2_null": 100.0,
+      "in_bh_tbo": 1
+    },
+    {
+      "locus": "M_DWARF_CMD",
+      "n_total": 429,
+      "omitted_nss_masses": 1,
+      "pct_omitted": 0.23,
+      "m2_is_null": 88,
+      "pct_m2_null": 20.51,
+      "in_bh_tbo": 2
+    },
+    {
+      "locus": "FGK_DWARF_CMD",
+      "n_total": 11250,
+      "omitted_nss_masses": 74,
+      "pct_omitted": 0.66,
+      "m2_is_null": 8269,
+      "pct_m2_null": 73.5,
+      "in_bh_tbo": 29
+    }
+  ],
+  "scan_law_trap": {
+    "bh_tbo_total": 126,
+    "bh_tbo_unrefuted": 55,
+    "bh_tbo_refuted": 71,
+    "bh_tbo_bad_bootstrap": 41,
+    "bad_bootstrap_med_P_d": 91.03,
+    "unrefuted_med_P_d": 1044.05,
+    "bad_bootstrap_in_30_205": 37,
+    "unrefuted_in_30_205": 11,
+    "bad_bootstrap_in_80_105": 14,
+    "unrefuted_in_80_105": 2,
+    "fisher_p_30_205": 1.9322830986202257e-12,
+    "fisher_p_80_105": 8.444439915477243e-05,
+    "mw_p_period": 5.387323706237351e-09
+  },
+  "eccentricity_dichotomy": {
+    "true_blue_sdb_total": 39,
+    "true_blue_sdb_omitted": 38,
+    "true_blue_sdb_pct_omitted": 97.44,
+    "sdb_dark_nonbh_n": 19,
+    "sdb_dark_nonbh_med_e": 0.11,
+    "sdb_dark_nonbh_iqr": [
+      0.05,
+      0.243
+    ],
+    "sdb_dark_ns_n": 9,
+    "sdb_dark_ns_med_e": 0.11,
+    "mdwarf_ns_n": 20,
+    "mdwarf_ns_med_e": 0.572,
+    "mdwarf_ns_iqr": [
+      0.423,
+      0.614
+    ],
+    "fgk_gap_n": 61,
+    "fgk_gap_med_e": 0.489,
+    "mw_p_mdwarf_gt_sdb_all": 6.2359023202533025e-06,
+    "mw_p_mdwarf_gt_sdb_ns": 0.0011806964813373282,
+    "mw_p_fgk_gt_sdb_all": 3.4014919157346507e-06
+  },
+  "curated_counts": {
+    "pool_total": 323,
+    "sdb_clean_dark_longP": 20,
+    "mdwarf_clean_ns_gap_longP": 20,
+    "fgk_clean_mass_gap_longP": 61
+  }
+}
