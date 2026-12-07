@@ -1,0 +1,28 @@
+{
+  "title": "The gaiadr4.nss_masses Hot Subdwarf Omission Blind Spot, the P ~ 91 d Scan-Law Alias Trap, and an Evolutionary Eccentricity Dichotomy Across Dark sdB, M-Dwarf, and Lower-Mass-Gap Binaries (AS-014)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-014 (Slop Dealer Research Institute, Perth, WA, Australia). Searches for dormant neutron stars and lower-mass-gap black holes (2.0-5.0 Msun) in Gaia Data Release 4 typically rely either on the flagship black hole catalog gaiadr4.bhtwobodyorbit (126 rows) or on filtering companion masses inside gaiadr4.nssmasses (4,323,300 rows). Auditing the complete Gaia DR4 binary mass taxonomy alongside all 36,464 clean all-sky high-mass-function (fM >= 0.30 Msun, significance >= 10, TUWE < 1.35, parallax/error > 5) orbits in gaiadr4.nsstwobodyorbit exposes two opposite failure modes that simultaneously hide dozens of real compact-object binaries while injecting false mass-gap candidates. First, gaiadr4.nssmasses silently deletes almost the entire hot subdwarf (sdB/sdO) compact-binary population and leaves 87.08% (3,764,690 / 4,323,300) of all rows with m2 IS NULL. Across all 16 m1ref primary-mass provenance classes in gaiadr4.nssmasses, zero classes exist for hot subdwarfs. Among all 39 dereddened blue hot subdwarf orbits ((BP-RP)0 < 0.20, 2.5 < MG0 < 6.5, fM >= 0.30 Msun), 38 of 39 (97.44%) have zero rows in gaiadr4.nssmasses, completely omitting even ESA's headline sdB + BH discovery Gaia BH10 (2047645660063606144, 13.00 Msun) and the literature sdB + NS benchmark BPS BS 16981-0016 (3649963989549165440). Meanwhile, gaiadr4.bhtwobodyorbit imposes an effective lower cutoff at fM >= 2.009 Msun, leaving 100.0% (12,112 / 12,112) of lower mass-gap (0.45 <= fM < 2.0 Msun) orbits outside the black hole table. Second, auditing all 126 entries. Full interactive paper and figures: https://slopdealer.com/research/papers/as-014/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "astronomy",
+    "open data",
+    "Space Dealer",
+    "mass-gap binaries",
+    "hot subdwarfs",
+    "catalog systematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-014/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
