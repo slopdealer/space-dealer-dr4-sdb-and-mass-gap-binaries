@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use the catalogs, figures, or verification scripts from Space Dealer study AS-014, please cite this archive."
+title: "The gaiadr4.nss_masses Hot Subdwarf Omission Blind Spot, the P ~ 91 d Scan-Law Alias Trap, and an Evolutionary Eccentricity Dichotomy Across Dark sdB, M-Dwarf, and Lower-Mass-Gap Binaries (AS-014)"
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+date-released: "2026-12-07"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-sdb-and-mass-gap-binaries"
+url: "https://slopdealer.com/research/papers/as-014/"
+keywords:
+  - Gaia DR4
+  - astronomy
+  - open data
+  - Space Dealer
+  - mass-gap binaries
+  - hot subdwarfs
+  - catalog systematics
