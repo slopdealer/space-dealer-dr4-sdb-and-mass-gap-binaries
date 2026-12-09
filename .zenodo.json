@@ -1,7 +1,7 @@
 {
   "title": "Hot subdwarfs missing from Gaia DR4 nss_masses, a short-period hazard band in the black-hole table, and candidate dark-companion binaries (AS-014)",
   "upload_type": "dataset",
-  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-014 (Slop Dealer Research Institute, Perth, WA, Australia). Searches for dormant neutron stars and lower-mass-gap black holes (2.0-5.0 Msun) in Gaia Data Release 4 typically rely either on the flagship black hole catalog gaiadr4.bhtwobodyorbit (126 rows) or on filtering companion masses inside gaiadr4.nssmasses (4,323,300 rows). Auditing the complete Gaia DR4 binary mass taxonomy alongside all 36,464 clean all-sky high-mass-function (fM >= 0.30 Msun, significance >= 10, TUWE < 1.35, parallax/error > 5) orbits in gaiadr4.nsstwobodyorbit exposes two opposite failure modes that simultaneously hide dozens of real compact-object binaries while injecting false mass-gap candidates. First, gaiadr4.nssmasses silently deletes almost the entire hot subdwarf (sdB/sdO) compact-binary population and leaves 87.08% (3,764,690 / 4,323,300) of all rows with m2 IS NULL. Across all 16 m1ref primary-mass provenance classes in gaiadr4.nssmasses, zero classes exist for hot subdwarfs. Among all 39 dereddened blue hot subdwarf orbits ((BP-RP)0 < 0.20, 2.5 < MG0 < 6.5, fM >= 0.30 Msun), 38 of 39 (97.44%) have zero rows in gaiadr4.nssmasses, completely omitting even ESA's headline sdB + BH discovery Gaia BH10 (2047645660063606144, 13.00 Msun) and the literature sdB + NS benchmark BPS BS 16981-0016 (3649963989549165440). Meanwhile, gaiadr4.bhtwobodyorbit imposes an effective lower cutoff at fM >= 2.009 Msun, leaving 100.0% (12,112 / 12,112) of lower mass-gap (0.45 <= fM < 2.0 Msun) orbits outside the black hole table. Second, auditing all 126 entries. Full interactive paper and figures: https://slopdealer.com/research/papers/as-014/",
+  "description": "Gaia DR4 nss_masses has no primary-mass class for hot subdwarfs, so 38 of 39 colour-selected blue hot-subdwarf orbits (including Gaia BH10) have no row there, and 87% of all its rows leave m2 empty. In the 126-row black-hole table, 37 of 41 orbits refuted by the bad-bootstrap test have periods of 30 to 205 days, against 11 of 55 unrefuted ones; these refuted orbits are also fainter and lower in significance, and no narrow quarter-year peak is shown. Long-period cuts leave candidate dark-companion binaries around colour-selected hot subdwarfs, M dwarfs and FGK stars, led by DR4 3529448096281322368 (about 2.9 solar masses around a G = 18.1 M dwarf); none has radial velocities, and faint high-mass-function orbits are often spurious. The M-dwarf candidates have more eccentric orbits than the hot-subdwarf ones (median 0.57 versus 0.11), but the two samples differ in brightness and orbit significance. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-014/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -24,5 +24,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
