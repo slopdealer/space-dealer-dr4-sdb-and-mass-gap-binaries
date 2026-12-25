@@ -4,7 +4,7 @@
   "description": "Gaia DR4 nss_masses has no primary-mass class for hot subdwarfs, so 38 of 39 colour-selected blue hot-subdwarf orbits (including Gaia BH10) have no row there, and 87% of all its rows leave m2 empty. In the 126-row black-hole table, 37 of 41 orbits refuted by the bad-bootstrap test have periods of 30 to 205 days, against 11 of 55 unrefuted ones; these refuted orbits are also fainter and lower in significance, and no narrow quarter-year peak is shown. Long-period cuts leave candidate dark-companion binaries around colour-selected hot subdwarfs, M dwarfs and FGK stars, led by DR4 3529448096281322368 (about 2.9 solar masses around a G = 18.1 M dwarf); none has radial velocities, and faint high-mass-function orbits are often spurious. The M-dwarf candidates have more eccentric orbits than the hot-subdwarf ones (median 0.57 versus 0.11), but the two samples differ in brightness and orbit significance. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-014/",
   "creators": [
     {
-      "name": "Russell, Sean",
+      "name": "Space Dealer",
       "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
     }
   ],
